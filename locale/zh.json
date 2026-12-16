@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WebDAV",
+    "description": "让智能体通过 webdav 工具访问 WebDAV 服务器，可列出目录、上传、下载、新建文件夹、删除和移动文件。在「插件」>「WebDAV」>「配置」中填写服务器地址、密码、远程根路径和写入权限。密码使用凭据引用 DSH_WEBDAV_PASSWORD；默认禁止修改；仅支持 HTTP Basic 认证。"
+  }
+}

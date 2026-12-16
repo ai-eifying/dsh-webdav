@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6.5 11.25C6.5 10.01 7.51 9 8.75 9H13.85C14.47 9 15.06 9.24 15.5 9.68L17.43 11.61C17.76 11.94 18.21 12.13 18.68 12.13H27.25C28.49 12.13 29.5 13.14 29.5 14.38V25.25C29.5 26.49 28.49 27.5 27.25 27.5H8.75C7.51 27.5 6.5 26.49 6.5 25.25V11.25Z" fill="url(#webdav-folder)" />
+  <path d="M14.7 22.6V14.4M11.7 17.4L14.7 14.4L17.7 17.4M21.3 14.4V22.6M18.3 19.6L21.3 22.6L24.3 19.6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="webdav-folder" x1="18" y1="9" x2="18" y2="27.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69B9FF" />
+      <stop offset="1" stop-color="#324DE2" />
+    </linearGradient>
+  </defs>
+</svg>

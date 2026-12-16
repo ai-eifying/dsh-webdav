@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WebDAV",
+    "description": "Access a WebDAV server from the agent with the webdav tool for listing, uploading, downloading, creating folders, deleting, and moving files. Configure the server URL, password, remote root path, and write access in Plugins > WebDAV > Configure. Passwords use DSH_WEBDAV_PASSWORD; changes are off by default; only HTTP Basic authentication is supported."
+  }
+}
